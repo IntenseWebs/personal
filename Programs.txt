@@ -1,0 +1,25 @@
+Timeshift
+Kleopatra
+git
+KeepassXC
+Qdirstat
+Hexchat
+Thunderbird
+Firefox
+FileZilla
+KVM/QEMU
+Remmina
+Kate
+ConvertAll
+Gparted
+LibreOffice
+SANE/XSANE
+Dconf Editor
+firewalld-config
+inkscape
+Session
+grub-customizer
+OBS Studio
+VSCodium
+VLC
+TigerVNC-viewer
