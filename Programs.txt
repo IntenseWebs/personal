@@ -1,25 +1,39 @@
-Timeshift
-Kleopatra
-git
-KeepassXC
-Qdirstat
-Hexchat
-Thunderbird
-Firefox
-FileZilla
-KVM/QEMU
-Remmina
-Kate
+7-zip
+Betterbird
 ConvertAll
-Gparted
-LibreOffice
-SANE/XSANE
 Dconf Editor
+FileZilla
+Firefox
 firewalld-config
-inkscape
-Session
+gimp
+git
+Gparted
 grub-customizer
+Hexchat
+inkscape
+KVM/QEMU/Virt-manager
+Kate
+KeepassXC
+Kleopatra
+LibreOffice
 OBS Studio
-VSCodium
-VLC
+Qdirstat
+Remmina
+SANE/XSANE
+SUGGESTED: Audacity - Adobe Audition
+SUGGESTED: Blender - Autodesk Maya/3ds Max
+SUGGESTED: HandBrake - Wondershare UniConverter
+SUGGESTED: Inkscape - Adobe Illustrator
+SUGGESTED: Krita, DarkTable - Corel Painter
+SUGGESTED: Nextcloud
+SUGGESTED: Notepad++
+SUGGESTED: QGIS - Esri ArcGIS
+SUGGESTED: Shotcut, OpenShot - Premiere Pro
+Session
+Thunderbird
 TigerVNC-viewer
+Timeshift
+VLC
+VSCodium
+yt-dlp
+

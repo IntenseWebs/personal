@@ -1,26 +1,50 @@
-HA NFS / ZFS File Server
-Tunneling
-FreeIPA/OpenVPN/FreeRadius/Tailscale
-OpensShift
-Ovirt
-Apache Cloudstack Openstack
-Automatic Upgrades
-Oracle/Boring Proxy/FRP
-pfSense/OpenSense/dd-wrt/open-wrt
-EtherPad Web Editor
-HAProxy/Let's Encrypt
-Suricata/SNORT/Graylog
-Wireguard
-ntopng
-NuKVM
-SyncThing Notes
-CEPH/Lustre/GlusterFS
+Pangolin CADDY
+OPNSense / OpenWRT	KEA DHCP IPV6 OpenVswitch
+FreeIPA/FreeRadius/OIDC	IPA Zitadel ID/KeyCloak/Authentik
+KVM / Qemu / OpenVSwitch
+AnsibleTerraform	ANSIBLE
+Kubernetes / LXConsole / Incus	RANCHER / K3S / K8S / RKE / Portainer.io
+XMPP
+Podman, Buildah, Skopeo, Nomad	DOCKER ALT., Portainer.io
+FLECTRA/OODOO	ERP
+HA NFS / ZFS File Server	TrueNAS
+netboot.xyz / DistroBox	NETBOOT, iPXE (DRBL,Clonezilla)
+Jenkins
 
-AWS Quickstart / AsciiDoc
-OpenNebula
-DNS BIND IPV6, Balancers
+Sphinx Documentation
+JELLYFIN Navidrome	Sonarr Radarr Streamyfin
+PEERTUBE	PEERTUBE & JITSI
+Suricata/SNORT/Graylog	GRAYLOG / Uptime Kuma
+Graphical Metrics	GRAFANA Loki / PROMETHEUS /Alert Mgr.
+DOCSIS 4
 NextCloud
+Ovirt
+Devops	CNCF Flux / Renovate Bot
+Object Storage	MINIO
+NGINX / Gunicorn / Django	UNIT,containerd, WASM, APACHE
+EMAIL	EXIM GITEA SERVER EMAILS
+PostgreSQL	PGADMIN4
 
+Automatic Upgrades	? Disable Automatic
+AWS Quickstart / AsciiDoc
+Discourse
+EtherPad
+HomeAssistant
+Matrix Chat
+NGINX / UNIT	UNIT WASM, APACHE
+ntopng
+pasetbin
 Spiffe Spire BoKS/Keon
-https://www.sphinx-doc.org/en/master/
-https://github.com/readthedocs/sphinx_rtd_theme
+Suricata/SNORT/Graylog
+VEOS VectorEngine NEC
+VyOS and OpenBSD
+wiki.js	JS WIKI / MediaWIKI
+Wireguard	Nginx Proxy Manager
+CertManager	Mesh Central
+QbitTorrent	Remotely
+Invoice Ninja	Guacamole Remote access
+Webmin	Netbird Wireguard VPN
+pikvm	MediaWiki
+Technitum DNS
+Netbird VPN, Wireguard
+immich photos
