@@ -1,4 +1,4 @@
-Git, Gitea, Bind9, Postgres and other python and html web servers running in KVM for initial control. Here's my re-prioritized and optimized version of my list.I re-ordered it from foundational → infrastructure → security/monitoring → services (the way most stable homelabs are built). Suggested better or more modern alternatives where they make sense for a typical homelab/self-hosted environment in 2026.
+Git, Gitea, Bind9, Postgres, Nginx and other python app and html web servers running in KVM for initial control. Here's my re-prioritized and optimized version of my in-progress list. I re-ordered it from foundational → infrastructure → security/monitoring → services (the way most stable labs are built). Suggested better or more modern alternatives where they make sense for a typical lab/self-hosted environment in 2026.
 
 **Phase 1: Base & Networking (Must be first)**
 
@@ -259,3 +259,58 @@ Goal: Secure access, observability, and threat protection before exposing servic
 -   Auth: Keycloak
     
 -   Storage: TrueNAS Scale
+
+
+-----------------
+
+OLD LISt
+
+Pangolin CADDY	
+OPNSense / OpenWRT	KEA DHCP IPV6 OpenVswitch
+FreeIPA/FreeRadius/OIDC	IPA Zitadel ID/KeyCloak/Authentik
+KVM / Qemu / OpenVSwitch	
+AnsibleTerraform	ANSIBLE
+Kubernetes / LXConsole / Incus	RANCHER / K3S / K8S / RKE / Portainer.io
+XMPP	
+Podman, Buildah, Skopeo, Nomad	DOCKER ALT., Portainer.io
+FLECTRA/OODOO	ERP
+HA NFS / ZFS File Server	TrueNAS
+netboot.xyz / DistroBox	NETBOOT, iPXE (DRBL,Clonezilla)
+Jenkins	
+	
+Sphinx Documentation	
+JELLYFIN Navidrome	Sonarr Radarr Streamyfin
+PEERTUBE	PEERTUBE & JITSI
+Suricata/SNORT/Graylog	GRAYLOG / Uptime Kuma
+Graphical Metrics	GRAFANA Loki / PROMETHEUS /Alert Mgr.
+DOCSIS 4	
+NextCloud	
+Ovirt	
+Devops	CNCF Flux / Renovate Bot
+Object Storage	MINIO
+NGINX / Gunicorn / Django	UNIT,containerd, WASM, APACHE
+EMAIL	EXIM GITEA SERVER EMAILS
+PostgreSQL	PGADMIN4
+Automatic Upgrades	? Disable Automatic
+AWS Quickstart / AsciiDoc	
+Discourse	
+EtherPad	
+HomeAssistant	
+Matrix Chat	
+NGINX / UNIT	UNIT WASM, APACHE
+ntopng	
+pasetbin	
+Spiffe Spire BoKS/Keon	
+Suricata/SNORT/Graylog	
+VEOS VectorEngine NEC 	
+VyOS and OpenBSD	
+wiki.js	JS WIKI / MediaWIKI
+Wireguard	Nginx Proxy Manager
+CertManager	Mesh Central
+QbitTorrent	Remotely
+Invoice Ninja	Guacamole Remote access
+Webmin	Netbird Wireguard VPN
+pikvm	MediaWiki
+Technitum DNS	
+Netbird VPN, Wireguard	
+immich photos	
