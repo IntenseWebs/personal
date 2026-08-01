@@ -37,3 +37,7 @@ VLC
 VSCodium
 yt-dlp
 
+SimpleScreenRecorder
+SUGGESTED: guvcview
+SUGGESTED: SimpleScreenRecorder
+guvcview
